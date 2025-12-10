@@ -1,4 +1,4 @@
-# 📊 Airflow ETL Project: Place Metrics
+# Airflow ETL Project: Place Metrics
 
 Dự án này là một quy trình ETL (Extract - Transform - Load) tự động sử dụng **Apache Airflow** và **PostgreSQL**.
 
@@ -88,6 +88,3 @@ SELECT * FROM daily_metrics;
 | metric\_date | average\_rating | places\_count | updated\_at |
 | :--- | :--- | :--- | :--- |
 | 2025-12-10 | 3.5 | 45 | 2025-12-10 14:30:00 |
-
-```
-```
