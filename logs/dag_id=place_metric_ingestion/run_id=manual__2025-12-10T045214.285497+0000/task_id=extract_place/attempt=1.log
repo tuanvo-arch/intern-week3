@@ -1,0 +1,29 @@
+[2025-12-10T04:52:16.625+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-12-10T04:52:16.639+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: place_metric_ingestion.extract_place manual__2025-12-10T04:52:14.285497+00:00 [queued]>
+[2025-12-10T04:52:16.645+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: place_metric_ingestion.extract_place manual__2025-12-10T04:52:14.285497+00:00 [queued]>
+[2025-12-10T04:52:16.646+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-12-10T04:52:16.656+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): extract_place> on 2025-12-10 04:52:14.285497+00:00
+[2025-12-10T04:52:16.662+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=523) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-12-10T04:52:16.664+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'place_metric_ingestion', 'extract_place', 'manual__2025-12-10T04:52:14.285497+00:00', '--job-id', '41', '--raw', '--subdir', 'DAGS_FOLDER/place_metric_ingestion.py', '--cfg-path', '/tmp/tmpkobe2ild']
+[2025-12-10T04:52:16.665+0000] {standard_task_runner.py:72} INFO - Started process 525 to run task
+[2025-12-10T04:52:16.665+0000] {standard_task_runner.py:105} INFO - Job 41: Subtask extract_place
+[2025-12-10T04:52:16.714+0000] {task_command.py:467} INFO - Running <TaskInstance: place_metric_ingestion.extract_place manual__2025-12-10T04:52:14.285497+00:00 [running]> on host c665cc25c3c5
+[2025-12-10T04:52:16.772+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='place_metric_ingestion' AIRFLOW_CTX_TASK_ID='extract_place' AIRFLOW_CTX_EXECUTION_DATE='2025-12-10T04:52:14.285497+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-10T04:52:14.285497+00:00'
+[2025-12-10T04:52:16.773+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-12-10T04:52:16.774+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-12-10T04:52:16.774+0000] {logging_mixin.py:190} INFO - Current task name:extract_place state:running start_date:2025-12-10 04:52:16.639953+00:00
+[2025-12-10T04:52:16.774+0000] {logging_mixin.py:190} INFO - Dag name:place_metric_ingestion and current dag run status:running
+[2025-12-10T04:52:16.775+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-12-10T04:52:16.775+0000] {logging_mixin.py:190} INFO - [2025-12-10 04:52:16.775782] Fetched 42 places from API.
+[2025-12-10T04:52:16.988+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-12-10T04:52:16.994+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-12-10T04:52:16.995+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=place_metric_ingestion, task_id=extract_place, run_id=manual__2025-12-10T04:52:14.285497+00:00, execution_date=20251210T045214, start_date=20251210T045216, end_date=20251210T045216
+[2025-12-10T04:52:17.002+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-12-10T04:52:17.004+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-12-10T04:52:17.004+0000] {logging_mixin.py:190} INFO - Dag name:place_metric_ingestion queued_at:2025-12-10 04:52:14.301653+00:00
+[2025-12-10T04:52:17.004+0000] {logging_mixin.py:190} INFO - Task hostname:c665cc25c3c5 operator:PythonOperator
+[2025-12-10T04:52:17.041+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-12-10T04:52:17.059+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-10T04:52:17.062+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

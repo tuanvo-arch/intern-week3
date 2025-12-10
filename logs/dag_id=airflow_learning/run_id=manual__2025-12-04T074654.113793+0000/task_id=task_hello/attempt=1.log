@@ -1,0 +1,29 @@
+[2025-12-04T07:46:55.635+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-12-04T07:46:55.645+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: airflow_learning.task_hello manual__2025-12-04T07:46:54.113793+00:00 [queued]>
+[2025-12-04T07:46:55.650+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: airflow_learning.task_hello manual__2025-12-04T07:46:54.113793+00:00 [queued]>
+[2025-12-04T07:46:55.651+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 1
+[2025-12-04T07:46:55.660+0000] {taskinstance.py:2889} INFO - Executing <Task(PythonOperator): task_hello> on 2025-12-04 07:46:54.113793+00:00
+[2025-12-04T07:46:55.665+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=159) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-12-04T07:46:55.667+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', '***_learning', 'task_hello', 'manual__2025-12-04T07:46:54.113793+00:00', '--job-id', '25', '--raw', '--subdir', 'DAGS_FOLDER/***_learning.py', '--cfg-path', '/tmp/tmpj0gvwv91']
+[2025-12-04T07:46:55.671+0000] {standard_task_runner.py:72} INFO - Started process 161 to run task
+[2025-12-04T07:46:55.674+0000] {standard_task_runner.py:105} INFO - Job 25: Subtask task_hello
+[2025-12-04T07:46:55.719+0000] {task_command.py:467} INFO - Running <TaskInstance: airflow_learning.task_hello manual__2025-12-04T07:46:54.113793+00:00 [running]> on host 07e44b2728ad
+[2025-12-04T07:46:55.778+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='***_learning' AIRFLOW_CTX_TASK_ID='task_hello' AIRFLOW_CTX_EXECUTION_DATE='2025-12-04T07:46:54.113793+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-04T07:46:54.113793+00:00'
+[2025-12-04T07:46:55.780+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-12-04T07:46:55.781+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-12-04T07:46:55.782+0000] {logging_mixin.py:190} INFO - Current task name:task_hello state:running start_date:2025-12-04 07:46:55.646245+00:00
+[2025-12-04T07:46:55.783+0000] {logging_mixin.py:190} INFO - Dag name:***_learning and current dag run status:running
+[2025-12-04T07:46:55.784+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-12-04T07:46:55.785+0000] {logging_mixin.py:190} INFO - hello VDTune!
+[2025-12-04T07:46:55.785+0000] {python.py:240} INFO - Done. Returned value was: None
+[2025-12-04T07:46:55.793+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-12-04T07:46:55.793+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=***_learning, task_id=task_hello, run_id=manual__2025-12-04T07:46:54.113793+00:00, execution_date=20251204T074654, start_date=20251204T074655, end_date=20251204T074655
+[2025-12-04T07:46:55.801+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-12-04T07:46:55.801+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-12-04T07:46:55.802+0000] {logging_mixin.py:190} INFO - Dag name:***_learning queued_at:2025-12-04 07:46:54.120548+00:00
+[2025-12-04T07:46:55.802+0000] {logging_mixin.py:190} INFO - Task hostname:07e44b2728ad operator:PythonOperator
+[2025-12-04T07:46:55.809+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-12-04T07:46:55.827+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-04T07:46:55.829+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

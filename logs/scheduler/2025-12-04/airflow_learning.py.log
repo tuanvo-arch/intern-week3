@@ -1,0 +1,172 @@
+[2025-12-04T07:41:29.670+0000] {processor.py:186} INFO - Started process (PID=62) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:41:29.672+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:41:29.676+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:41:29.675+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:41:29.716+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:41:29.710+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_learning.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_learning.py", line 13, in <module>
+    task_hello = PythonOperator(
+                 ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 501, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 222, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 501, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 949, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to PythonOperator (task_id: task_hello). Invalid arguments were:
+**kwargs: {'op_kawrgs': {'user_name': 'VDTune'}}
+[2025-12-04T07:41:29.717+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:41:29.750+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.088 seconds
+[2025-12-04T07:42:00.252+0000] {processor.py:186} INFO - Started process (PID=127) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:00.254+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:42:00.256+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:00.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:00.270+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:00.266+0000] {dagbag.py:387} ERROR - Failed to import: /opt/airflow/dags/airflow_learning.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py", line 383, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/airflow/dags/airflow_learning.py", line 13, in <module>
+    task_hello = PythonOperator(
+                 ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 501, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 222, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 501, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 949, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to PythonOperator (task_id: task_hello). Invalid arguments were:
+**kwargs: {'op_kawrgs': {'user_name': 'VDTune'}}
+[2025-12-04T07:42:00.271+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:00.289+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.044 seconds
+[2025-12-04T07:42:22.185+0000] {processor.py:186} INFO - Started process (PID=192) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:22.186+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:42:22.188+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.188+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:22.203+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:22.278+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.278+0000] {override.py:1911} INFO - Created Permission View: can edit on DAG:airflow_learning
+[2025-12-04T07:42:22.285+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.285+0000] {override.py:1911} INFO - Created Permission View: can read on DAG:airflow_learning
+[2025-12-04T07:42:22.289+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.289+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG:airflow_learning
+[2025-12-04T07:42:22.295+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.294+0000] {override.py:1911} INFO - Created Permission View: can delete on DAG Run:airflow_learning
+[2025-12-04T07:42:22.299+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.298+0000] {override.py:1911} INFO - Created Permission View: can read on DAG Run:airflow_learning
+[2025-12-04T07:42:22.303+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.303+0000] {override.py:1911} INFO - Created Permission View: menu access on DAG Run:airflow_learning
+[2025-12-04T07:42:22.307+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.307+0000] {override.py:1911} INFO - Created Permission View: can create on DAG Run:airflow_learning
+[2025-12-04T07:42:22.307+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.307+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:42:22.315+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.315+0000] {dag.py:3262} INFO - Creating ORM DAG for airflow_learning
+[2025-12-04T07:42:22.316+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:22.316+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:42:22.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.147 seconds
+[2025-12-04T07:42:52.960+0000] {processor.py:186} INFO - Started process (PID=257) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:52.962+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:42:52.963+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:52.963+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:52.974+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:42:52.987+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:52.987+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:42:52.996+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:42:52.996+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:42:53.011+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.055 seconds
+[2025-12-04T07:43:23.967+0000] {processor.py:186} INFO - Started process (PID=323) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:43:23.967+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:43:23.969+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:43:23.969+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:43:23.983+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:43:23.997+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:43:23.997+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:43:24.007+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:43:24.007+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:43:24.021+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.059 seconds
+[2025-12-04T07:43:53.452+0000] {processor.py:186} INFO - Started process (PID=388) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:43:53.453+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:43:53.455+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:43:53.455+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:43:53.473+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:43:53.488+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:43:53.488+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:43:53.498+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:43:53.498+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:43:53.518+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.071 seconds
+[2025-12-04T07:44:24.201+0000] {processor.py:186} INFO - Started process (PID=453) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:44:24.201+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:44:24.203+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:44:24.203+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:44:24.218+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:44:24.234+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:44:24.234+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:44:24.245+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:44:24.245+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:44:24.260+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.064 seconds
+[2025-12-04T07:44:54.712+0000] {processor.py:186} INFO - Started process (PID=518) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:44:54.888+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:44:54.962+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:44:54.961+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:44:54.985+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:44:55.009+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:44:55.008+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:44:55.123+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:44:55.123+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:44:55.145+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.442 seconds
+[2025-12-04T07:45:24.114+0000] {processor.py:186} INFO - Started process (PID=583) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:45:24.115+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:45:24.117+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:45:24.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:45:24.136+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:45:24.207+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:45:24.207+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:45:24.216+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:45:24.216+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:45:24.235+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.127 seconds
+[2025-12-04T07:45:54.397+0000] {processor.py:186} INFO - Started process (PID=648) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:45:54.397+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:45:54.400+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:45:54.400+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:45:54.449+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:45:54.463+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:45:54.463+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:45:54.476+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:45:54.476+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:45:54.498+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.106 seconds
+[2025-12-04T07:46:25.552+0000] {processor.py:186} INFO - Started process (PID=713) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:46:25.553+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:46:25.555+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:46:25.555+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:46:25.564+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:46:25.577+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:46:25.577+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:46:25.585+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:46:25.585+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:46:25.599+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.051 seconds
+[2025-12-04T07:46:42.740+0000] {processor.py:186} INFO - Started process (PID=761) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:46:42.741+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:46:42.743+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:46:42.743+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:46:42.760+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:46:42.777+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:46:42.777+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:46:42.787+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:46:42.787+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:46:42.805+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.069 seconds
+[2025-12-04T07:47:13.153+0000] {processor.py:186} INFO - Started process (PID=821) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:47:13.153+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:47:13.155+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:47:13.155+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:47:13.167+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:47:13.180+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:47:13.180+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:47:13.190+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:47:13.190+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:47:13.204+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.055 seconds
+[2025-12-04T07:47:43.849+0000] {processor.py:186} INFO - Started process (PID=884) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:47:43.851+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:47:43.853+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:47:43.852+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:47:43.864+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:47:43.879+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:47:43.879+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:47:43.889+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:47:43.889+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:47:43.904+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.059 seconds
+[2025-12-04T07:48:14.626+0000] {processor.py:186} INFO - Started process (PID=942) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:48:14.627+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:48:14.629+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:48:14.629+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:48:14.650+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:48:14.664+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:48:14.663+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:48:14.673+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:48:14.673+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:48:14.690+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.068 seconds
+[2025-12-04T07:48:45.532+0000] {processor.py:186} INFO - Started process (PID=1007) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:48:45.533+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:48:45.535+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:48:45.535+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:48:45.547+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:48:45.561+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:48:45.561+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:48:45.571+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:48:45.571+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:48:45.585+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.057 seconds
+[2025-12-04T07:49:16.335+0000] {processor.py:186} INFO - Started process (PID=1072) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:49:16.336+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:49:16.338+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:49:16.338+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:49:16.348+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:49:16.362+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:49:16.362+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:49:16.371+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:49:16.371+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:49:16.386+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.056 seconds
+[2025-12-04T07:49:46.634+0000] {processor.py:186} INFO - Started process (PID=1137) to work on /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:49:46.635+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/airflow_learning.py for tasks to queue
+[2025-12-04T07:49:46.637+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:49:46.637+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:49:46.647+0000] {processor.py:925} INFO - DAG(s) 'airflow_learning' retrieved from /opt/airflow/dags/airflow_learning.py
+[2025-12-04T07:49:46.660+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:49:46.659+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-12-04T07:49:46.670+0000] {logging_mixin.py:190} INFO - [2025-12-04T07:49:46.669+0000] {dag.py:4180} INFO - Setting next_dagrun for airflow_learning to None, run_after=None
+[2025-12-04T07:49:46.686+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/airflow_learning.py took 0.056 seconds

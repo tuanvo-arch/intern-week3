@@ -1,0 +1,32 @@
+[2025-12-04T03:04:35.179+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-12-04T03:04:35.189+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: demo_parallel_5_tasks.5_ket_thuc manual__2025-12-04T03:04:14.969819+00:00 [queued]>
+[2025-12-04T03:04:35.195+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: demo_parallel_5_tasks.5_ket_thuc manual__2025-12-04T03:04:14.969819+00:00 [queued]>
+[2025-12-04T03:04:35.195+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2025-12-04T03:04:35.204+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): 5_ket_thuc> on 2025-12-04 03:04:14.969819+00:00
+[2025-12-04T03:04:35.209+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=104) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-12-04T03:04:35.211+0000] {standard_task_runner.py:72} INFO - Started process 106 to run task
+[2025-12-04T03:04:35.211+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'demo_parallel_5_tasks', '5_ket_thuc', 'manual__2025-12-04T03:04:14.969819+00:00', '--job-id', '9', '--raw', '--subdir', 'DAGS_FOLDER/demo_dag.py', '--cfg-path', '/tmp/tmplws_s5kp']
+[2025-12-04T03:04:35.212+0000] {standard_task_runner.py:105} INFO - Job 9: Subtask 5_ket_thuc
+[2025-12-04T03:04:35.254+0000] {task_command.py:467} INFO - Running <TaskInstance: demo_parallel_5_tasks.5_ket_thuc manual__2025-12-04T03:04:14.969819+00:00 [running]> on host cf25a1c9618e
+[2025-12-04T03:04:35.303+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='demo_parallel_5_tasks' AIRFLOW_CTX_TASK_ID='5_ket_thuc' AIRFLOW_CTX_EXECUTION_DATE='2025-12-04T03:04:14.969819+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-04T03:04:14.969819+00:00'
+[2025-12-04T03:04:35.305+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2025-12-04T03:04:35.305+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2025-12-04T03:04:35.306+0000] {logging_mixin.py:190} INFO - Current task name:5_ket_thuc state:running start_date:2025-12-04 03:04:35.190508+00:00
+[2025-12-04T03:04:35.306+0000] {logging_mixin.py:190} INFO - Dag name:demo_parallel_5_tasks and current dag run status:running
+[2025-12-04T03:04:35.306+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-12-04T03:04:35.307+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2025-12-04T03:04:35.308+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'echo "Hoan thanh toan bo DAG!"']
+[2025-12-04T03:04:35.316+0000] {subprocess.py:99} INFO - Output:
+[2025-12-04T03:04:35.317+0000] {subprocess.py:106} INFO - Hoan thanh toan bo DAG!
+[2025-12-04T03:04:35.318+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2025-12-04T03:04:35.334+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-12-04T03:04:35.335+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=demo_parallel_5_tasks, task_id=5_ket_thuc, run_id=manual__2025-12-04T03:04:14.969819+00:00, execution_date=20251204T030414, start_date=20251204T030435, end_date=20251204T030435
+[2025-12-04T03:04:35.340+0000] {logging_mixin.py:190} INFO - Task instance in success state
+[2025-12-04T03:04:35.342+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: running
+[2025-12-04T03:04:35.342+0000] {logging_mixin.py:190} INFO - Dag name:demo_parallel_5_tasks queued_at:2025-12-04 03:04:14.983581+00:00
+[2025-12-04T03:04:35.342+0000] {logging_mixin.py:190} INFO - Task hostname:cf25a1c9618e operator:BashOperator
+[2025-12-04T03:04:35.385+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-12-04T03:04:35.397+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-12-04T03:04:35.404+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
